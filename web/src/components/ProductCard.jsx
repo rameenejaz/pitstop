@@ -1,0 +1,3 @@
+import { motion } from 'framer-motion';
+import { Arrow } from './Icon';
+export default function ProductCard({ product, index }) { return <motion.article className="product-card" initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .18 }} transition={{ duration: .55, delay: index * .1 }} whileHover={{ y: -7 }}><div className="product-image"><img src={product.image} alt="" /><button aria-label={`View ${product.name}`}><Arrow diagonal /></button></div><p>{product.type}</p><div><h3>{product.name}</h3><span>{product.price}</span></div></motion.article>; }

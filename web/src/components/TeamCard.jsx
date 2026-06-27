@@ -1,0 +1,3 @@
+import { motion } from 'framer-motion';
+import { Arrow } from './Icon';
+export default function TeamCard({ team, index }) { return <motion.article className="team-card" initial={{ opacity: 0, scale: .97 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ duration: .55, delay: index * .09 }} whileHover={{ y: -8 }}><img src={team.image} alt="" /><div className="team-shade" style={{ background: team.color }} /><div className="team-meta"><span>{team.code}</span><h3>{team.name}</h3><a href="#shop" aria-label={`Explore ${team.name}`}><Arrow diagonal /></a></div></motion.article>; }

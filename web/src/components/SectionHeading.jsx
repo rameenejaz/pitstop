@@ -1,0 +1,2 @@
+import { motion } from 'framer-motion';
+export default function SectionHeading({ eyebrow, title, link }) { return <motion.div className="section-heading" initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .3 }} transition={{ duration: .6 }}><div><p className="eyebrow">{eyebrow}</p><h2>{title}</h2></div>{link && <a className="text-link" href="#shop">{link}<span>↗</span></a>}</motion.div>; }

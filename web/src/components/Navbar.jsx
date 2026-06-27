@@ -1,0 +1,3 @@
+import { motion } from 'framer-motion';
+import { Bag, Menu } from './Icon';
+export default function Navbar() { return <motion.header className="nav" initial={{ y: -24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: .7 }}><a className="brand" href="#top" aria-label="Apex home">APEX<span>®</span></a><nav><a href="#teams">Teams</a><a href="#drivers">Drivers</a><a href="#shop">Shop</a><a href="#journal">Journal</a></nav><div className="nav-actions"><a className="account" href="/login.html">Account</a><button aria-label="Shopping bag"><Bag /></button><button className="menu" aria-label="Open menu"><Menu /></button></div></motion.header>; }
